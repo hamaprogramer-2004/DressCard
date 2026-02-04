@@ -12,7 +12,7 @@ function App() {
        <DressCard name="silksaree" image={silkSareeImage}price="50000" />
        <DressCard name="cottonshirt"image={cottonshirtImage}price="1200" />
        <DressCard name="Denim jeans"image={denimjeansImage}price="2500" />
-    </div>
+    </div> 
   );
 }
 export default App;
